@@ -6,3 +6,4 @@ langchain-google-genai
 langchain-community
 langchain-huggingface
 python-dotenv
+pyrefly
